@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+  <title>Climate Dashboard — Welcome</title>
+  <link rel="stylesheet" href="/static/style.css">
+
+  <style>
+    /* Background Climate Image (Blurred + Fullscreen) */
+    .welcome-body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat fixed;
+        filter: blur(0px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    /* Blur Overlay for smooth climate effect */
+    .welcome-body::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        backdrop-filter: blur(6px);
+        z-index: 0;
+    }
+
+    .welcome-container {
+        position: relative;
+        z-index: 2;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(12px);
+        color: white;
+        text-align: center;
+        padding: 60px 40px;
+        border-radius: 20px;
+        width: 85%;
+        max-width: 800px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .welcome-title {
+        font-size: 45px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .welcome-text {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    .welcome-btn {
+        padding: 14px 35px;
+        background: #1cb5e0;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .welcome-btn:hover {
+        background: #159ac0;
+        transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body class="welcome-body">
+  <div class="welcome-container">
+    <h1 class="welcome-title">Welcome to the Climate Dashboard</h1>
+    <p class="welcome-text">Explore country-wise climate patterns using MongoDB Map-Reduce.</p>
+    <button class="welcome-btn" onclick="location.href='/analysis'">Open Dashboard</button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Climate Dashboard — Analysis</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="analysis-body">
+
+  <div class="dashboard-container">
+    <h1>Climate Dashboard – Year-wise Analysis</h1>
+
+    <div id="mrIndicator" class="mr-badge">Map-Reduce Active</div>
+
+    <label><strong>Select Country:</strong></label>
+    <select id="countrySelect" class="country-dropdown"></select>
+
+    <div class="chart-box"><h2>Rainfall Trend (mm)</h2><canvas id="chartRain"></canvas></div>
+    <div class="chart-box"><h2>Extreme Weather Events (count)</h2><canvas id="chartExtreme"></canvas></div>
+    <div class="chart-box"><h2>Average Temperature (°C)</h2><canvas id="chartTemp"></canvas></div>
+    <div class="chart-box"><h2>Sea Level Rise (mm)</h2><canvas id="chartSea"></canvas></div>
+    <div class="chart-box"><h2>CO₂ Emissions (Tons/Capita)</h2><canvas id="chartCO2"></canvas></div>
+
+  </div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
