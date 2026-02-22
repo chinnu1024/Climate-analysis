@@ -42,11 +42,11 @@ climate_flask_app/
 
 1. Clone the repository:
 
-   git clone https://github.com/YOUR-USERNAME/climate-flask-app.git
+   git clone https://github.com/chinnu1024/Climate-analysis.git
 
 2. Navigate to project folder:
 
-   cd climate-flask-app
+   cd Climate analysis
 
 3. Create virtual environment:
 
@@ -81,10 +81,7 @@ climate_flask_app/
 - Add advanced analytics
 - Improve UI/UX design
 
----
 
-## 👩‍💻 Author
-
-Chinmayi R P  
 Internship Project  
+
 2025
